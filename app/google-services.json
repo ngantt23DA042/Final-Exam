@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "295926951260",
+    "firebase_url": "https://cakestore-757e3-default-rtdb.firebaseio.com",
+    "project_id": "cakestore-757e3",
+    "storage_bucket": "cakestore-757e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295926951260:android:b9aab75764b0cd68cd6599",
+        "android_client_info": {
+          "package_name": "com.example.cakestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-wwzLrMlG7IgUJHuV3euBBVKKCtZIzs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295926951260:android:5140a9c2d173ca3dcd6599",
+        "android_client_info": {
+          "package_name": "com.example.shopclothes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-wwzLrMlG7IgUJHuV3euBBVKKCtZIzs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
